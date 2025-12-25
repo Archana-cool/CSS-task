@@ -1,0 +1,21 @@
+body{
+    height: 100vh;
+    background-color: palevioletred;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-weight: bold;
+    font-size: 100px;
+    color: navy;
+    text-shadow: 7px 7px 5px gray;
+    
+    animation: float 3s linear infinite;
+    animation-direction:alternate;
+}
+@keyframes float{
+    from {transform: rotate(20deg);}
+
+    to {transform: rotate(-20deg);}
+}
